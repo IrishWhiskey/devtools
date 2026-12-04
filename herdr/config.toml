@@ -3,3 +3,8 @@ onboarding = false
 [keys]
 open_worktree = "prefix+shift+o"
 remove_worktree = "prefix+shift+k"
+
+[[keys.command]]
+key = "prefix+shift+j"
+type = "shell"
+command = "herdr pane swap --direction down"
