@@ -24,6 +24,7 @@ Safe to re-run at any time: every step is idempotent.
 | `zsh`   | zsh, oh-my-zsh, zsh-autosuggestions; sources `zsh/zshrc` from `~/.zshrc`    |
 | `herdr` | herdr CLI + config symlink at `~/.config/herdr/config.toml`                  |
 | `nvim`  | neovim (brew on macOS, official tarball on Linux), config symlink, jupytext  |
+| `agents`| clones the skills repo to `~/.agents/skills`, links skills into `~/.claude/skills` |
 
 Finally it ensures zsh is your login shell.
 
