@@ -29,3 +29,6 @@ vim.opt.updatetime = 50
 vim.opt.colorcolumn = "120"
 
 vim.g.mapleader = " "
+
+-- Neovim does not detect .mdx files on its own (they fall back to "conf")
+vim.filetype.add({ extension = { mdx = "mdx" } })

@@ -7,6 +7,9 @@ return {
             install_dir = vim.fn.stdpath("data") .. "/site",
         })
 
+        -- No dedicated mdx parser: parse .mdx files as markdown
+        vim.treesitter.language.register("markdown", "mdx")
+
         vim.api.nvim_create_autocmd("FileType", {
             callback = function()
                 pcall(vim.treesitter.start)
